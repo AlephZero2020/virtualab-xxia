@@ -197,7 +197,7 @@ table.glossary-table th { background:#f5faff; font-weight:700; text-align:left; 
                   tags$div(
                     style = "font-size:22px; color:#4682B4;",
                     HTML(
-                      "Desarrollado por <b>Verónica del Carmen Quijada Monroy</b> y <b>Víctor Manuel Ulloa</b> como parte del <b>Proyecto PE14226</b>, dentro del <b>Programa de Apoyo a Proyectos para Innovar y Mejorar la Educación</b>, de la <b>Universidad Nacional Autónoma de México</b>."
+                      "Desarrollado por <b>Verónica del Carmen Quijada Monroy</b> y <b>Víctor Manuel Ulloa. Trabajo realizado con el apoyo del Programa UNAM-DGAPA-PAPIME PE314226</b>"
                     )
                   )
                 )
